@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Website Sederhana</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #3498db;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #2c3e50;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #3498db;
+        }
+
+        section {
+            padding: 40px 20px;
+            background-color: white;
+            margin: 20px auto;
+            max-width: 900px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: #ecf0f1;
+            padding: 20px;
+            border-radius: 8px;
+            flex: 1;
+            min-width: 250px;
+        }
+
+        button {
+            padding: 12px 25px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Website Sederhana</h1>
+        <p>Contoh Website HTML & CSS untuk Pemula</p>
+        <button>Pelajari Lebih Lanjut</button>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+
+    <section id="home">
+        <h2>Selamat Datang</h2>
+        <p>
+            Website ini dibuat sebagai contoh sederhana penggunaan HTML dan CSS
+            dalam satu file. Struktur dibuat rapi dan mudah dipahami oleh pemula.
+        </p>
+        <p>
+            Dengan memahami dasar HTML dan CSS, kamu sudah bisa membuat website
+            sendiri tanpa perlu framework tambahan.
+        </p>
+    </section>
+
+    <section id="tentang">
+        <h2>Tentang Website</h2>
+        <p>
+            Website ini menggunakan konsep sederhana, fokus pada tata letak,
+            warna, dan keterbacaan. Semua gaya ditulis langsung di dalam file HTML.
+        </p>
+        <p>
+            Cocok digunakan sebagai latihan, tugas sekolah, atau proyek awal
+            sebelum belajar JavaScript dan framework modern.
+        </p>
+    </section>
+
+    <section id="layanan">
+        <h2>Layanan Kami</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Belajar HTML</h3>
+                <p>
+                    Memahami struktur dasar website seperti heading, paragraf,
+                    link, dan gambar.
+                </p>
+            </div>
+            <div class="card">
+                <h3>Belajar CSS</h3>
+                <p>
+                    Mengatur tampilan website mulai dari warna, layout,
+                    hingga animasi sederhana.
+                </p>
+            </div>
+            <div class="card">
+                <h3>Web Sederhana</h3>
+                <p>
+                    Membuat website ringan, cepat, dan mudah dikembangkan.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak">
+        <h2>Kontak Kami</h2>
+        <p>
+            Jika kamu tertarik belajar lebih lanjut, silakan hubungi kami
+            melalui informasi di bawah ini.
+        </p>
+        <p>
+            Email: example@email.com <br>
+            Telepon: 0812-3456-7890
+        </p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Website Sederhana. Dibuat untuk latihan.</p>
+    </footer>
+
+</body>
+</html>
